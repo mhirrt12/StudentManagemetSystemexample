@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBU Student Management System</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="h1">DBU Student Management System</h1>
+        <nav>
+           <a href="#home">Home|</a>
+           <a href="#addstudent">Add Student|</a>
+           <a href="#viewstudents">View Student|</a>
+           <a href="#contact">Contacts</a>
+        </nav>
+    </header>
+    <div class="home" id="home" with="100%" height="200px">
+        <h2 id="wel">Welcome to DBU Student Management System</h2><br><br>
+        <p>This System is help full for students as management system</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <i>Reprehenderit debitis dolor</i>Reprehenderit debitis dolor rem eligendi optio! Aliquid, illum dolorum porro repellat sequi <del>repellendus</del> sapiente illo placeat eligendi quaerat sint? Obcaecati, eos molestiae!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur <em>adipisicing elit.</em> Asperiores quaerat aliquid repellendus quam voluptatem rerum quibusdam, a temporibus nesciunt, veniam pariatur dicta nulla, blanditiis fuga beatae perspiciatis accusamus earum sequi.Minima fuga,  reprehenderit excepturi ducimus! Aut!<>Fugit exercitationem natus a autem, <strong>dignissimos praesentium non</strong> esse quae <sup>consectetur corrupti </sup>
+            quaerat aliquam impedit asperiores <sub>sed aut illum </sub> tempora aspernatur odio voluptatibus enim. Minima sunt vitae aperiam? Cupiditate, molestias.Nam excepturi nobis voluptatum culpa corporis dicta consectetur praesentium quod dolorum repellat! Modi ratione, impedit facere quaerat sequi doloremque repellat nesciunt! </p>
+    </div>
+     <h2 style="text-align: center;">Add Students</h2><br>
+    <form action="add" id="addstudent">
+       
+        <label for="fname" >First Name:</label><br>
+        <input type="text" id="fname" name="fname" class="form" required width="200px"><br>
+         <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lname"  class="form" required><br>
+         <label for="id">Student ID</label><br>
+        <input type="number" id="id" name="id"  class="form" required><br><br>
+        <label for="dep">Select Department</label>
+         <select name="dep" id="dep" required>
+         <option value="se" selected>SoftWare Engineering</option>
+         <option value="cs">Computer Science</option>
+          <option value="is">Information System</option>
+           <option value="it">Information  Technology</option>
+            <option value="ds">Data Science</option>
+         </select><br><br>
+         <label for="add">Address</label><br>
+         <textarea name="address" id="add" cols="50px" rows="5px">pls enter your address...
+         </textarea><br><br>
+         <input type="submit" value="Submit" id="button">
+    </form><br><br>
+    <table border="1" cellPadding="20px" id="viewstudents">
+        <caption id="caption">Student Records Table</caption>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Gender</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>kal</td>
+            <td>SoftWare Engineering</td>
+            <td>Female</td>
+        </tr>
+         <tr>
+            <td>2</td>
+            <td>bruk</td>
+            <td>SoftWare Engineering</td>
+            <td>Male</td>
+        </tr>
+         <tr>
+            <td>3</td>
+            <td>beza</td>
+            <td>Data Science</td>
+            <td>Female</td>
+        </tr>
+         <tr>
+            <td>4</td>
+            <td>kte</td>
+            <td>Information System</td>
+            <td>Female</td>
+        </tr>
+    </table>
+    <div class="contact" id="contact">
+        <h2 id="h2">Contact Us</h2>
+        <h5><span>Email:</span>dbustudentmanagementsystem@gmail.com</a></h5>
+        <h5><span>Phone:</span>+251923457689</h5>
+        <h5><span>Address:</span>Debrebrhan University Debrebrhan Ethiopia</h5>
+    </div>
+    
+</body>
+</html>
